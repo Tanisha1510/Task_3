@@ -230,9 +230,7 @@ Repeat
 
 <br>
 
-<!-- Add your Tinkercad Circuit Screenshot Here -->
-
-<img width="900" alt="Adaptive Smart Lighting Circuit" src="YOUR_IMAGE_LINK_HERE" />
+<img width="765" height="551" alt="image" src="https://github.com/user-attachments/assets/28313050-844f-4309-af8b-f7f0c1081b8e" />
 
 <br>
 
@@ -319,9 +317,8 @@ DARK - LIGHT DIM
 
 <br>
 
-<!-- Add Serial Monitor Screenshot Here -->
+<img width="295" height="340" alt="image" src="https://github.com/user-attachments/assets/12710931-8527-4c4c-9bd6-45560982d527" />
 
-<img width="900" alt="Serial Monitor Output" src="YOUR_SERIAL_MONITOR_IMAGE_LINK_HERE" />
 
 <br>
 
@@ -405,20 +402,16 @@ The project can be further enhanced into an **IoT-based smart lighting system** 
 
 ### 💡 Tinkercad Simulation:
 
-🔗 **ADD YOUR TINKERCAD SIMULATION LINK HERE**
+🔗 https://www.tinkercad.com/things/hwnyCcaL7P9-adaptive-lighting-system?sharecode=hIg-wuQDmmxDOJlGokCzCrMIp6BENdJ65bpVUqcpHqM
 
 <br>
 
 ### 📂 Project Simulation Working:
 
-🔗 **ADD YOUR VIDEO / GOOGLE DRIVE LINK HERE**
+🔗(https://drive.google.com/file/d/1dEodT9COCDwnbCDbZun0cakR4kA76TXI/view?usp=sharing)
 
 <br>
 
 ---
 
-<div align="center">
 
-### ⭐ Adaptive Smart Lighting for a Smarter and More Energy-Efficient Future 💡⚡
-
-</div>
